@@ -31,5 +31,16 @@
     "url": "",
     "status": "Officer",
     "order": 3
+  },
+  {
+    "id": "aff-1798342441668",
+    "organization": "Association of Student Assistants",
+    "position": "Internal Secretary",
+    "period": "2026-2027",
+    "location": "Cor Jesu College, Inc.",
+    "description": "",
+    "url": "",
+    "status": "Active",
+    "order": 4
   }
 ]
