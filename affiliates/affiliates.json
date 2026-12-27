@@ -42,5 +42,16 @@
     "url": "",
     "status": "Active",
     "order": 4
+  },
+  {
+    "id": "aff-1798343444008",
+    "organization": "College of Special Programs Student Government",
+    "position": "Logistics Chairperson",
+    "period": "2026-2027",
+    "location": "",
+    "description": "",
+    "url": "",
+    "status": "Active",
+    "order": 5
   }
 ]
