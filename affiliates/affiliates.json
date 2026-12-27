@@ -53,5 +53,16 @@
     "url": "",
     "status": "Active",
     "order": 5
+  },
+  {
+    "id": "aff-1798344637554",
+    "organization": "Association of Computer Studies Students",
+    "position": "Logistics Undersecretary",
+    "period": "2026-2027",
+    "location": "Cor Jesu College, Inc.",
+    "description": "",
+    "url": "",
+    "status": "Active",
+    "order": 6
   }
 ]
