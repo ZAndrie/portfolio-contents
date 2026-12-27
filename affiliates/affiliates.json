@@ -20,5 +20,16 @@
     "url": "",
     "status": "Officer",
     "order": 2
+  },
+  {
+    "id": "aff-1798341892924",
+    "organization": "Association of Computer Studies Students",
+    "position": "Public Information Officer",
+    "period": "2025-2026",
+    "location": "Cor Jesu College, Inc.",
+    "description": "",
+    "url": "",
+    "status": "Officer",
+    "order": 3
   }
 ]
