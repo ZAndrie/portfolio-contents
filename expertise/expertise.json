@@ -52,5 +52,25 @@
     "year": "2023-2027",
     "percentage": "100%",
     "order": 7
+  },
+  {
+    "id": "exp-1798426435343",
+    "category": "experience",
+    "title": "Project Commissions",
+    "subtitle": "Freelance",
+    "year": "2022-2026",
+    "percentage": "100%",
+    "order": 7,
+    "desc": "Thesis & Research Papers\nSchool Projects\nCoding Projects",
+    "bullets": [
+      "Thesis & Research Papers",
+      "School Projects",
+      "Coding Projects"
+    ],
+    "achievements": [
+      "Thesis & Research Papers",
+      "School Projects",
+      "Coding Projects"
+    ]
   }
 ]
