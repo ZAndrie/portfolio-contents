@@ -79,5 +79,25 @@
       "School Projects",
       "Coding Projects"
     ]
+  },
+  {
+    "id": "exp-1798434967272",
+    "category": "skills",
+    "title": "Graphics Design",
+    "subtitle": "Canva",
+    "year": "",
+    "percentage": "100%",
+    "order": 8,
+    "desc": "Posters\nInforgraphics\nCertificates",
+    "bullets": [
+      "Posters",
+      "Inforgraphics",
+      "Certificates"
+    ],
+    "achievements": [
+      "Posters",
+      "Inforgraphics",
+      "Certificates"
+    ]
   }
 ]
