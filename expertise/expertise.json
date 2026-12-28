@@ -51,7 +51,14 @@
     "subtitle": "Cor Jesu College",
     "year": "2023-2027",
     "percentage": "100%",
-    "order": 7
+    "order": 7,
+    "desc": "LIRC Staff",
+    "bullets": [
+      "LIRC Staff"
+    ],
+    "achievements": [
+      "LIRC Staff"
+    ]
   },
   {
     "id": "exp-1798426435343",
