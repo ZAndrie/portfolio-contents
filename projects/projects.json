@@ -106,5 +106,17 @@
     "updatedAt": "2026-12-29T04:55:21.623Z",
     "order": 3,
     "hidden": false
+  },
+  {
+    "id": "gh-1433025253",
+    "title": "Inventory System Project",
+    "category": "Web Development",
+    "subtitle": "IT PROF ELEC 5 PROJECT",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/Inventory-System-Project",
+    "githubUrl": "https://github.com/ZAndrie/Inventory-System-Project",
+    "projectUrl": "https://github.com/ZAndrie/Inventory-System-Project",
+    "hidden": true,
+    "updatedAt": "2026-12-29T04:56:06.108Z",
+    "order": 10
   }
 ]
