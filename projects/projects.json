@@ -82,5 +82,17 @@
     "updatedAt": "2026-12-29T04:54:35.348Z",
     "order": 1,
     "hidden": false
+  },
+  {
+    "id": "gh-1465072129",
+    "title": "Servio Resto System",
+    "category": "Vue",
+    "subtitle": "Multi-branch restaurant POS, pay-first ordering, and live kitchen display system with split-tender billing and thermal receipt printing.",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/Servio-RestoSystem",
+    "projectUrl": "https://servio-resto-system.vercel.app",
+    "githubUrl": "https://github.com/ZAndrie/Servio-RestoSystem",
+    "updatedAt": "2026-12-29T04:55:00.890Z",
+    "order": 2,
+    "hidden": false
   }
 ]
