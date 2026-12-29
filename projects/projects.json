@@ -142,5 +142,17 @@
     "updatedAt": "2026-12-29T04:56:56.213Z",
     "order": 11,
     "hidden": false
+  },
+  {
+    "id": "gh-1134311625",
+    "title": "Library Management SIA",
+    "category": "PHP / Blade",
+    "subtitle": "Integrated library information system featuring a star-schema analytics database, REST APIs, a faculty portal, and an embedded library chatbot.",
+    "imageUrl": "https://raw.githubusercontent.com/ZAndrie/LibraryManagementSIA/main/LMS.png",
+    "projectUrl": "https://github.com/ZAndrie/LibraryManagementSIA",
+    "githubUrl": "https://github.com/ZAndrie/LibraryManagementSIA",
+    "updatedAt": "2026-12-29T04:57:19.930Z",
+    "order": 12,
+    "hidden": false
   }
 ]
