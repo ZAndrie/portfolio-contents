@@ -70,5 +70,17 @@
     "hidden": true,
     "updatedAt": "2026-12-29T03:49:06.769Z",
     "order": 6
+  },
+  {
+    "id": "gh-1513754075",
+    "title": "Allocat",
+    "category": "TypeScript",
+    "subtitle": "Offline-first personal finance web app that separates everyday spending, locked savings, bills, and shared group funds in one workspace.",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/Allocat",
+    "projectUrl": "https://allocat-ph.vercel.app",
+    "githubUrl": "https://github.com/ZAndrie/Allocat",
+    "updatedAt": "2026-12-29T03:58:39.795Z",
+    "order": 1,
+    "hidden": false
   }
 ]
