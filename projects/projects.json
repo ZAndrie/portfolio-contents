@@ -58,5 +58,17 @@
     "hidden": true,
     "updatedAt": "2026-10-30T05:13:15.072Z",
     "order": 5
+  },
+  {
+    "id": "gh-1390478188",
+    "title": "Inventory system",
+    "category": "PHP / Blade",
+    "subtitle": "Blade project featuring interactive design and robust system architecture.",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/Inventory-system",
+    "githubUrl": "https://github.com/ZAndrie/Inventory-system",
+    "projectUrl": "https://github.com/ZAndrie/Inventory-system",
+    "hidden": true,
+    "updatedAt": "2026-12-29T03:49:06.769Z",
+    "order": 6
   }
 ]
