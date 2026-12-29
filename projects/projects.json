@@ -118,5 +118,17 @@
     "hidden": true,
     "updatedAt": "2026-12-29T04:56:06.108Z",
     "order": 10
+  },
+  {
+    "id": "gh-1134319465",
+    "title": "Emblemize AI",
+    "category": "Python / AI",
+    "subtitle": "Deep-learning car emblem classifier and camera app that identifies vehicle brands in real time from uploaded photos or live mobile captures.",
+    "imageUrl": "https://raw.githubusercontent.com/ZAndrie/EmblemizeAI/main/EmblemizeAI.png",
+    "projectUrl": "https://github.com/ZAndrie/EmblemizeAI",
+    "githubUrl": "https://github.com/ZAndrie/EmblemizeAI",
+    "updatedAt": "2026-12-29T04:56:21.410Z",
+    "order": 10,
+    "hidden": false
   }
 ]
