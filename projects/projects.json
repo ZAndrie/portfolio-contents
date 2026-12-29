@@ -94,5 +94,17 @@
     "updatedAt": "2026-12-29T04:55:00.890Z",
     "order": 2,
     "hidden": false
+  },
+  {
+    "id": "gh-1454896860",
+    "title": "library booking",
+    "category": "TypeScript",
+    "subtitle": "Unified library desk operations portal for conflict-free discussion room reservations, counter laptop checkouts, and overdue loan tracking.",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/library-booking",
+    "projectUrl": "https://lirc-booking.vercel.app",
+    "githubUrl": "https://github.com/ZAndrie/library-booking",
+    "updatedAt": "2026-12-29T04:55:21.623Z",
+    "order": 3,
+    "hidden": false
   }
 ]
