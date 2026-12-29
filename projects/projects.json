@@ -166,5 +166,17 @@
     "updatedAt": "2026-12-29T04:57:54.523Z",
     "order": 13,
     "hidden": false
+  },
+  {
+    "id": "gh-1290861895",
+    "title": "Vax Care",
+    "category": "TypeScript",
+    "subtitle": "Community vaccination and healthcare management system helping administrators, health workers, and residents track immunization doses and schedules.",
+    "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/VaxCare",
+    "projectUrl": "https://github.com/ZAndrie/VaxCare",
+    "githubUrl": "https://github.com/ZAndrie/VaxCare",
+    "updatedAt": "2026-12-29T04:58:21.114Z",
+    "order": 14,
+    "hidden": false
   }
 ]
