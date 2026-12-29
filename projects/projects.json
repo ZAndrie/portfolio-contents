@@ -154,5 +154,17 @@
     "updatedAt": "2026-12-29T04:57:19.930Z",
     "order": 12,
     "hidden": false
+  },
+  {
+    "id": "gh-1249051413",
+    "title": "ARDINO",
+    "category": "Augmented Reality",
+    "subtitle": "Interactive augmented reality dinosaur app that scans physical markers to bring 3D prehistoric species to life with audio and educational info.",
+    "imageUrl": "https://raw.githubusercontent.com/ZAndrie/ARDINO/main/ARDino%20Logo.png",
+    "projectUrl": "https://github.com/ZAndrie/ARDINO",
+    "githubUrl": "https://github.com/ZAndrie/ARDINO",
+    "updatedAt": "2026-12-29T04:57:54.523Z",
+    "order": 13,
+    "hidden": false
   }
 ]
