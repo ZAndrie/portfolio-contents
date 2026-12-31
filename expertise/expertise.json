@@ -99,5 +99,27 @@
       "Inforgraphics",
       "Certificates"
     ]
+  },
+  {
+    "id": "exp-1798738666213",
+    "category": "skills",
+    "title": "Author / Writer",
+    "subtitle": "A writer in Wattpad for fictional books focused on slow burn romance and fiction.",
+    "year": "Current",
+    "percentage": "100%",
+    "order": 9,
+    "desc": "Published Books\nThousand Readers\nReached Top #1 on Wattpad Categories\nNominated for Wattys 2025 & 2026",
+    "bullets": [
+      "Published Books",
+      "Thousand Readers",
+      "Reached Top #1 on Wattpad Categories",
+      "Nominated for Wattys 2025 & 2026"
+    ],
+    "achievements": [
+      "Published Books",
+      "Thousand Readers",
+      "Reached Top #1 on Wattpad Categories",
+      "Nominated for Wattys 2025 & 2026"
+    ]
   }
 ]
