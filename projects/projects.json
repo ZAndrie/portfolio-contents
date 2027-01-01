@@ -107,9 +107,11 @@
     "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/library-booking",
     "projectUrl": "https://lirc-booking.vercel.app",
     "githubUrl": "https://github.com/ZAndrie/library-booking",
-    "updatedAt": "2026-12-29T04:55:21.623Z",
+    "updatedAt": "2027-01-01T03:50:15.910Z",
     "order": 3,
-    "hidden": false
+    "hidden": false,
+    "ownership": "owner",
+    "position": "Full-Stack Developer"
   },
   {
     "id": "gh-1433025253",
