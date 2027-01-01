@@ -79,9 +79,11 @@
     "imageUrl": "https://opengraph.githubassets.com/1/ZAndrie/Allocat",
     "projectUrl": "https://allocat-ph.vercel.app",
     "githubUrl": "https://github.com/ZAndrie/Allocat",
-    "updatedAt": "2026-12-29T04:54:35.348Z",
+    "updatedAt": "2027-01-01T03:42:16.408Z",
     "order": 1,
-    "hidden": false
+    "hidden": false,
+    "ownership": "owner",
+    "position": "Full-Stack Developer"
   },
   {
     "id": "gh-1465072129",
