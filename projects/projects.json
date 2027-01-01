@@ -204,7 +204,7 @@
     "id": "proj-1798775667139",
     "title": "Equinox Exchange - Equinox DEX",
     "category": "Web 3, Rust Blockchain (Stellar Soroban) , Next.JS, Freighter Extension",
-    "subtitle": "SmartMargin (formerly PerpWallet) is an advanced, non-custodial Smart Wallet designed specifically for high-performance decentralized finance (DeFi) and perpetual futures trading on the Stellar network. Built using Soroban Smart Contracts (Rust) and a Next.js frontend, SmartMargin abstracts the complexities of margin trading into a seamless, high-speed user experience.\n\nBy leveraging Stellar's fast finality (5 seconds) and sub-cent fees, SmartMargin allows traders to open, manage, and liquidate leveraged positions without the exorbitant gas fees or latency associated with traditional Ethereum-based DeFi platforms.",
+    "subtitle": "SmartMargin (formerly PerpWallet) is an advanced, non-custodial Smart Wallet designed specifically for high-performance decentralized finance (DeFi) and perpetual futures trading on the Stellar network. Built using Soroban Smart Contracts (Rust) and a Next.js frontend, SmartMargin abstracts the complexities of margin trading into a seamless, high-speed user experience.",
     "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1200",
     "projectUrl": "",
     "githubUrl": "https://github.com/Dranyl-23/EquinoxDEX",
@@ -213,6 +213,6 @@
     "order": 17,
     "hidden": false,
     "createdAt": "2027-01-01T03:54:27.140Z",
-    "updatedAt": "2027-01-01T03:54:27.140Z"
+    "updatedAt": "2027-01-01T03:55:09.608Z"
   }
 ]
